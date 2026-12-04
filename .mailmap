@@ -1,1 +1,9 @@
-Xiaobo <269351206+liuxiaobo0920@users.noreply.github.com> <mvOfosterboydP1FD80@technologist.com>
+void setup() {
+  Serial.begin(115200);
+  Serial.println("ESP32 Started");
+}
+
+void loop() {
+  Serial.println("Running...");
+  delay(1000);
+}
